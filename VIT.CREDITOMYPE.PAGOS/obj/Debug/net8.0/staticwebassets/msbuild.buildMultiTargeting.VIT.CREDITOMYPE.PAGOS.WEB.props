@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\VIT.CREDITOMYPE.PAGOS.WEB.props" />
+</Project>

@@ -1,0 +1,196 @@
+﻿@{
+     ViewData["Title"] = "Mi Saldo Vacacional";
+     ViewData["Oportunidad"] = "active";
+     Layout = "~/Views/Shared/_Layout.cshtml";
+    //Layout = null;
+}
+<!--begin::Row-->
+<div class="row g-5 g-xxl-10">
+    @await Html.PartialAsync("~/Views/Shared/_Menu.cshtml")
+
+	<!--begin::Col-->
+	<div class="col-xl-8">
+
+		<!--begin::Table widget 13-->
+		<div class="card card-flush h-xl-100">
+			<!--begin::Header-->
+			<div class="card-header pt-7">
+				<!--begin::Title-->
+				<h3 class="card-title align-items-start flex-column">
+					<span class="card-label fw-bold text-gray-800">Oportunidades</span>
+					<span class="text-gray-500 mt-1 fw-semibold fs-6"> 100 oportunidades recientes!!!</span>
+				</h3>
+				<!--end::Title-->
+				
+			</div>
+			<!--end::Header-->
+			<!--begin::Body-->
+			<div class="card-body pt-3 pb-4">
+				<!--begin::Table container-->
+				<div class="table-responsive">
+					<!--begin::Table-->
+					<table class="table table-row-dashed align-middle gs-0 gy-4 my-0">
+						<!--begin::Table head-->
+						<thead>
+							<tr class="fs-7 fw-bold text-gray-500 border-bottom-0">
+								<th class="p-0 min-w-200px"></th>
+								<th class="p-0 min-w-150px"></th>
+								<th class="p-0 min-w-125px"></th>
+								<th class="p-0 min-w-125px"></th>
+							</tr>
+						</thead>
+						<!--end::Table head-->
+						<!--begin::Table body-->
+						<tbody>
+							<tr>
+								<td>
+									<div class="d-flex align-items-center">
+										<!--begin::Avatar-->
+										<div class="symbol symbol- symbol-40px me-3">
+											<span class="symbol-label fs-2x fw-semibold text-success bg-light-success">N</span>
+										</div>
+										<!--end::Avatar-->
+										<div class="d-flex justify-content-start flex-column">
+											<a href="account/overview.html" class="text-gray-800 fw-bold text-hover-primary mb-1 fs-6">Jesus Fernando</a>
+											<span class="text-gray-500 fw-semibold d-block fs-7">Pacheco Romero</span>
+										</div>
+									</div>
+								</td>
+								<td class="text-end">
+									<span class="text-gray-800 fw-bold d-block mb-1 fs-6">1.70</span>
+									<span class="fw-semibold text-gray-500 d-block">% Retorno</span>
+								</td>
+								<td class="text-end">
+									<a href="#" class="text-gray-800 fw-bold text-hover-primary d-block mb-1 fs-6">S/ 5,400</a>
+									<span class="text-gray-500 fw-semibold d-block fs-7">Inversión</span>
+								</td>
+								<td class="float-end text-end border-0">
+									<div class="rating">
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+									</div>
+									<span class="text-gray-500 fw-semibold d-block fs-7 mt-1">Calificación</span>
+								</td>
+								
+							</tr>
+							<tr>
+								<td>
+									<div class="d-flex align-items-center">
+										<!--begin::Avatar-->
+										<div class="symbol symbol- symbol-40px me-3">
+											<span class="symbol-label fs-2x fw-semibold text-success bg-light-success">N</span>
+										</div>
+										<!--end::Avatar-->
+										<div class="d-flex justify-content-start flex-column">
+											<a href="account/overview.html" class="text-gray-800 fw-bold text-hover-primary mb-1 fs-6">Jesus Fernando</a>
+											<span class="text-gray-500 fw-semibold d-block fs-7">Pacheco Romero</span>
+										</div>
+									</div>
+								</td>
+								<td class="text-end">
+									<span class="text-gray-800 fw-bold d-block mb-1 fs-6">1.70</span>
+									<span class="fw-semibold text-gray-500 d-block">% Retorno</span>
+								</td>
+								<td class="text-end">
+									<a href="#" class="text-gray-800 fw-bold text-hover-primary d-block mb-1 fs-6">S/ 5,400</a>
+									<span class="text-gray-500 fw-semibold d-block fs-7">Inversión</span>
+								</td>
+								<td class="float-end text-end border-0">
+									<div class="rating">
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+									</div>
+									<span class="text-gray-500 fw-semibold d-block fs-7 mt-1">Calificación</span>
+								</td>
+
+							</tr>
+							<tr>
+								<td>
+									<div class="d-flex align-items-center">
+										<!--begin::Avatar-->
+										<div class="symbol symbol- symbol-40px me-3">
+											<span class="symbol-label fs-2x fw-semibold text-success bg-light-success">N</span>
+										</div>
+										<!--end::Avatar-->
+										<div class="d-flex justify-content-start flex-column">
+											<a href="account/overview.html" class="text-gray-800 fw-bold text-hover-primary mb-1 fs-6">Jesus Fernando</a>
+											<span class="text-gray-500 fw-semibold d-block fs-7">Pacheco Romero</span>
+										</div>
+									</div>
+								</td>
+								<td class="text-end">
+									<span class="text-gray-800 fw-bold d-block mb-1 fs-6">1.70</span>
+									<span class="fw-semibold text-gray-500 d-block">% Retorno</span>
+								</td>
+								<td class="text-end">
+									<a href="#" class="text-gray-800 fw-bold text-hover-primary d-block mb-1 fs-6">S/ 5,400</a>
+									<span class="text-gray-500 fw-semibold d-block fs-7">Inversión</span>
+								</td>
+								<td class="float-end text-end border-0">
+									<div class="rating">
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label checked">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+										<div class="rating-label ">
+											<i class="ki-outline ki-star fs-6"></i>
+										</div>
+									</div>
+									<span class="text-gray-500 fw-semibold d-block fs-7 mt-1">Calificación</span>
+								</td>
+
+							</tr>
+						
+						</tbody>
+						<!--end::Table body-->
+					</table>
+				</div>
+				<!--end::Table container-->
+			</div>
+
+			
+			<!--end: Card Body-->
+		</div>
+		<!--end::Table widget 13-->
+
+		
+		
+	</div>
+	<!--end::Col-->
+
+</div>
+<!--end::Row-->
